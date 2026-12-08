@@ -4,6 +4,25 @@
 
 **可以交付：** 可编辑的 Blender 工程、逐镜时间轴、SRT、H.264 High / 8-bit 4:2:0 MP4。支持导入现成旁白或歌曲；试跑不需要账号、API Key 或外部素材。
 
+## 作品演示
+
+<table>
+<tr>
+<td align="center"><strong>《江雪》</strong></td>
+<td align="center"><strong>《茅屋为秋风所破歌》</strong></td>
+</tr>
+<tr>
+<td><a href="https://github.com/orime/blender-story-film/releases/download/film-demos/jiangxue.mp4"><img src="https://github.com/orime/blender-story-film/releases/download/film-demos/jiangxue-preview.gif" width="384" alt="《江雪》动图预览：风雪里一叶渔舟"></a></td>
+<td><a href="https://github.com/orime/blender-story-film/releases/download/film-demos/maowu-1080p.mp4"><img src="https://github.com/orime/blender-story-film/releases/download/film-demos/maowu-preview.gif" width="384" alt="《茅屋为秋风所破歌》动图预览：屋顶的茅草被秋风掀走"></a></td>
+</tr>
+<tr>
+<td>18 秒 · Blender。<a href="https://github.com/orime/blender-story-film/releases/download/film-demos/jiangxue.mp4">下载完整版 MP4</a> · <a href="https://www.bilibili.com/video/BV1DBCcz7E8F/">B 站观看</a></td>
+<td>1 分 26 秒 · 1080P。早期 Python + ModernGL 作品，展示分镜与程序化动画思路，不是本 Skill 的 Blender 直出。<a href="https://github.com/orime/blender-story-film/releases/download/film-demos/maowu-1080p.mp4">下载完整版 MP4</a></td>
+</tr>
+</table>
+
+动图和成片都在 [GitHub Releases](https://github.com/orime/blender-story-film/releases/tag/film-demos)，不在 Git 源码目录。安装只克隆技能代码和小型可运行示例，不会下载视频。
+
 ## 安装
 
 把整个仓库克隆到 Agent 能发现的技能目录，必须保留 SKILL.md 与脚本的相对位置。以下是 Codex 的用户级安装：
