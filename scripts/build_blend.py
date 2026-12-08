@@ -47,11 +47,17 @@ def build(out, custom):
         scene.render.resolution_x = plan["width"]
         scene.render.resolution_y = plan["height"]
         scene.render.resolution_percentage = 100
-        scene.render.engine = "CYCLES" if plan["engine"] == "cycles" else "BLENDER_EEVEE"
         if plan["engine"] == "cycles":
+            scene.render.engine = "CYCLES"
             scene.cycles.device = 'CPU'
             scene.cycles.samples = 4 if plan["preview"] else 32
-            scene.cycles.use_denoising = True
+            # Some Linux builds omit OpenImageDenoise; keep the default portable.
+            scene.cycles.use_denoising = False
+        else:
+            try:
+                scene.render.engine = "BLENDER_EEVEE"
+            except TypeError:
+                scene.render.engine = "BLENDER_EEVEE_NEXT"  # Blender 4.3/4.4
         scene.render.image_settings.file_format = "PNG"
         scene.render.image_settings.color_mode = "RGB"
         scene.render.image_settings.color_depth = "8"
