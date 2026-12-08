@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td>18 秒 · Blender。<a href="https://github.com/orime/blender-story-film/releases/download/film-demos/jiangxue.mp4">下载完整版 MP4</a> · <a href="https://www.bilibili.com/video/BV1DBCcz7E8F/">B 站观看</a></td>
-<td>1 分 26 秒 · 1080P。早期 Python + ModernGL 作品，展示分镜与程序化动画思路，不是本 Skill 的 Blender 直出。<a href="https://github.com/orime/blender-story-film/releases/download/film-demos/maowu-1080p.mp4">下载完整版 MP4</a></td>
+<td>1 分 26 秒 · 1080P。早期 Python + ModernGL 作品，展示分镜与程序化动画思路，不是本 Skill 的 Blender 直出。<a href="https://github.com/orime/blender-story-film/releases/download/film-demos/maowu-1080p.mp4">下载完整版 MP4</a> · <a href="https://www.bilibili.com/video/BV1HvCFzhEHN/">B 站观看</a></td>
 </tr>
 </table>
 
@@ -25,7 +25,7 @@
 
 <a href="https://github.com/orime/blender-story-film/releases/download/film-demos/chunjiang-576p.mp4"><img src="https://github.com/orime/blender-story-film/releases/download/film-demos/chunjiang-preview.gif" width="384" alt="《春江花月夜》动图预览：花枝掠过镜头，月光映在江面"></a>
 
-2 分 06 秒 · 原生 576P。Python + ModernGL 作品，展示月色倒影、落花和连续运镜。[下载完整版 MP4](https://github.com/orime/blender-story-film/releases/download/film-demos/chunjiang-576p.mp4)
+2 分 06 秒 · 原生 576P。Python + ModernGL 作品，展示月色倒影、落花和连续运镜。[下载完整版 MP4](https://github.com/orime/blender-story-film/releases/download/film-demos/chunjiang-576p.mp4) · [B 站观看](https://www.bilibili.com/video/BV1YgCFzmEYo/)
 
 动图和成片都在 [GitHub Releases](https://github.com/orime/blender-story-film/releases/tag/film-demos)，不在 Git 源码目录。安装只克隆技能代码和小型可运行示例，不会下载视频。
 
